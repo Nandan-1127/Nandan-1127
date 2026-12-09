@@ -34,8 +34,8 @@ CSE undergraduate at IIITDM Jabalpur, passionate about building impactful softwa
 
 ## 🏆 Competitive Programming
 
-- **LeetCode:** Knight | 600+ Problems | 1886 Rating — [Profile](https://leetcode.com/)
+- **LeetCode:** Knight | 600+ Problems | 1905 Rating — [Profile](https://leetcode.com/u/codedge_shot21/)
 - **Codeforces:** Pupil | 1349 Rating — [Profile](https://codeforces.com/profile/codedge_shot21)
-- **CodeChef:** 2-Star | 1597 Max Rating — [Profile](https://www.codechef.com/users/code_vortex_99)
+- **CodeChef:** 3-Star | 1600 Max Rating — [Profile](https://www.codechef.com/users/code_vortex_99)
 
 **1000+ problems solved** across competitive programming platforms.
